@@ -1,0 +1,11 @@
+{
+  "name": "fireworks-bg",
+  "owner": { "name": "kkaida-ai" },
+  "plugins": [
+    {
+      "name": "fireworks-bg",
+      "source": "./",
+      "description": "/fireworks-bg opens a pane beside the chat where fireworks keep going off"
+    }
+  ]
+}
